@@ -17,7 +17,7 @@ Hecho con Flutter. Funciona sin internet: todo se guarda primero en el teléfono
 
 ```bash
 flutter pub get
-dart run build_runner build --delete-conflicting-outputs
+dart run build_runner build
 flutter run -d windows     # prueba rápida en la PC
 flutter run                # teléfono Android conectado
 ```

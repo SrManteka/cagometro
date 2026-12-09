@@ -19,7 +19,7 @@ jobs:
       - run: flutter pub get
       # El codigo generado de drift (*.g.dart) esta en .gitignore -- sin este
       # paso el build falla porque falta el archivo 'part'.
-      - run: dart run build_runner build --delete-conflicting-outputs
+      - run: dart run build_runner build
       - run: flutter test
       - run: flutter build apk --release
       - uses: actions/upload-artifact@v4
@@ -35,7 +35,7 @@ jobs:
         with:
           channel: stable
       - run: flutter pub get
-      - run: dart run build_runner build --delete-conflicting-outputs
+      - run: dart run build_runner build
       # --no-codesign: sin esto, el build exige un Apple Developer Program
       # de pago para firmar. El .ipa resultante se firma despues, en el
       # propio iPhone, con SideStore y un Apple ID gratis -- no aqui.

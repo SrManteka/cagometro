@@ -54,7 +54,7 @@ Igual que AppEscolar:
 
 - Español neutro con tuteo en documentación/comentarios; identificadores de código en inglés.
 - **Nunca** subir secretos al repo. Las claves de Supabase (Fase 3) van fuera del control de versiones.
-- El código generado (`*.g.dart`) está en `.gitignore`: se regenera con `dart run build_runner build --delete-conflicting-outputs`.
+- El código generado (`*.g.dart`) está en `.gitignore`: se regenera con `dart run build_runner build`.
 - Commits y push solo cuando el dueño del repo lo pida.
 
 ## Entorno de desarrollo (Windows)
